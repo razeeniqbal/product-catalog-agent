@@ -1,0 +1,16 @@
+Unedited run of demo/run_demo.py, model openai:gpt-4.1-mini
+
+You: I need a hex bolt M12
+  [call] search_products({'query': 'hex bolt M12'})
+  [result] {"status": "needs_clarification", "query": "hex bolt M12", "question": "Which of these did you mean?", "choices": [{"id": "P-0002", "name": "Hex Bolt M12 x 50mm HD", "code": "FST-HB-M12X50-HD", "price": 2.65, "currency": "MYR", "uom": "PCS", "stock": 180, "description": "Hot-dip galvanised heavy-duty hexagon head bolt for outdoor structural use.", "confidence": 0.98}, {"id": "P-0001", "name": "Hex Bolt M12 x 50mm", "code": "FST-HB-M12X50", "price": 1.85, "currency": "MYR", "uom": "PCS", "stock": 420, "description": "Grade 8.8 zinc-plated hexagon head bolt, coarse thread, 50mm shank.", "confidence": 0.97}, {"id": "P-0003", "name": "Hex Bolt M10 x 40mm", "code": "FST-HB-M10X40", "price": 1.4, "currency": "MYR", "uom": "PCS", "stock": 610, "description": "Grade 8.8 zinc-plated hexagon head bolt, coarse thread, 40mm shank.", "confidence": 0.83}, {"id": "P-0009", "name": "Hex Bolt M16 x 80mm", "code": "FST-HB-M16X80", "price": 4.1, "currency": "MYR", "uom": "PCS", "stock": 95, "description": "Grade 8.8 zinc-plated hexagon head bolt for heavy bracketry.", "confidence": 0.81}, {"id": "P-0004", "name": "Hex Nut M12", "code": "FST-HN-M12", "price": 0.35, "currency": "MYR", "uom": "PCS", "stock": 2400, "description": "Grade 8 zinc-plated hexagon nut to suit M12 coarse thread.", "confidence": 0.78}]}
+Agent: "hex bolt M12": Which of these did you mean?
+1. P-0002 Hex Bolt M12 x 50mm HD, MYR 2.65 per PCS. Hot-dip galvanised heavy-duty hexagon head bolt for outdoor structural use.
+2. P-0001 Hex Bolt M12 x 50mm, MYR 1.85 per PCS. Grade 8.8 zinc-plated hexagon head bolt, coarse thread, 50mm shank.
+3. P-0003 Hex Bolt M10 x 40mm, MYR 1.40 per PCS. Grade 8.8 zinc-plated hexagon head bolt, coarse thread, 40mm shank.
+4. P-0009 Hex Bolt M16 x 80mm, MYR 4.10 per PCS. Grade 8.8 zinc-plated hexagon head bolt for heavy bracketry.
+5. P-0004 Hex Nut M12, MYR 0.35 per PCS. Grade 8 zinc-plated hexagon nut to suit M12 coarse thread.
+
+You: The galvanised one please
+  [call] get_product_details({'product_id': 'P-0002'})
+  [result] {"status": "ok", "product": {"id": "P-0002", "name": "Hex Bolt M12 x 50mm HD", "code": "FST-HB-M12X50-HD", "price": 2.65, "currency": "MYR", "uom": "PCS", "stock": 180, "description": "Hot-dip galvanised heavy-duty hexagon head bolt for outdoor structural use.", "category": "Fasteners"}}
+Agent: The hex bolt M12 x 50mm HD is hot-dip galvanised, heavy-duty for outdoor structural use. It costs MYR 2.65 per piece and there are 180 pieces in stock.

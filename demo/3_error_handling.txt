@@ -1,0 +1,19 @@
+Unedited run of demo/run_demo.py, model openai:gpt-4.1-mini
+
+You: Show me product P-9999
+  [call] get_product_details({'product_id': 'P-9999'})
+  [result] {"status": "error", "error": "product_not_found", "message": "No product has id 'P-9999'. Use search_products to find it."}
+Agent: No product with ID P-9999 was found. Please provide a product name or description to search for.
+
+You: Add -4 measuring tapes 5m to my shortlist
+Agent: The quantity -4 is invalid. Please provide a positive whole number for the quantity.
+
+You: Do you sell pizza ovens?
+  [call] search_products({'query': 'pizza oven'})
+  [result] {"status": "no_results", "message": "Nothing in the catalog matches 'pizza oven'. Try a more common product name, a product code, or one of these categories.", "categories": ["Adhesives & Sealants", "Cables & Wiring", "Circuit Protection", "Electrical", "Electricals", "Fasteners", "Hand Tools", "Plumbing", "Power Tools", "Safety Equipment"]}
+Agent: There are no pizza ovens in the catalog. You may want to check categories like Electrical, Power Tools, or Hand Tools for related equipment.
+
+You: What's on my shortlist?
+  [call] get_shortlist({})
+  [result] {"status": "empty", "message": "The shortlist is empty."}
+Agent: Your shortlist is currently empty.
